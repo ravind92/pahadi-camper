@@ -12,7 +12,7 @@ try {
   await p.goto(URL_);
   await p.waitForFunction(() => { const l = document.querySelector('#ld'); return !l || l.hidden || getComputedStyle(l).opacity === '0'; });
   const tap = s => p.evaluate(s => document.querySelector(s).click(), s);
-  await tap('[data-l="en"]'); await tap('#st'); await tap('[data-k="river"]'); await tap('#go');
+  await tap('#tg'); await tap('[data-v="en"]'); await tap('[data-a="b"]'); await tap('#st'); await tap('[data-k="river"]'); await tap('#go');
   await p.waitForFunction(() => /Get in the 4x4/.test(document.querySelector('#todo').textContent));
 } catch (e) { bad.push(String(e.message)); }
 await b.close();
